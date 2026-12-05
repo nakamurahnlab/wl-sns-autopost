@@ -53,7 +53,8 @@
     "coin-case-5": "2026-12-02T13:13:47.998772+09:00",
     "mini-wallet-5": "2026-12-03T13:47:01.710135+09:00",
     "phone-shoulder-5": "2026-12-04T14:50:00.937356+09:00",
-    "leather-iphone-case-5": "2026-12-04T23:37:18.059158+09:00"
+    "leather-iphone-case-5": "2026-12-04T23:37:18.059158+09:00",
+    "fossil-townsman-automatic-sloan-tictac-2026": "2026-12-05T13:11:32.006856+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -221,19 +222,18 @@
   ],
   "sitemap_at": "2026-11-02T19:59:05.010677+09:00",
   "last": {
-    "handle": "leather-iphone-case-5",
-    "url": "https://wardrobe-lab.jp/blogs/news/leather-iphone-case-5",
-    "post_id": "18079452464478185",
-    "at": "2026-12-04T23:37:18.059158+09:00",
-    "mode": "auto:evening"
+    "handle": "fossil-townsman-automatic-sloan-tictac-2026",
+    "url": "https://wardrobe-lab.jp/blogs/news/fossil-townsman-automatic-sloan-tictac-2026",
+    "post_id": "18110206406324798",
+    "at": "2026-12-05T13:11:32.006856+09:00",
+    "mode": "auto:noon"
   },
   "last_backfill_date": "2026-11-05",
   "last_new_date": "2026-11-06",
   "slots": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "done": [
-      "noon",
-      "evening"
+      "noon"
     ]
   }
 }
