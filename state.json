@@ -58,7 +58,8 @@
     "pen-case-5": "2026-12-05T23:08:10.166932+09:00",
     "necktie-brand-5": "2026-12-06T12:46:20.046173+09:00",
     "mens-earrings-5": "2026-12-06T22:07:52.393981+09:00",
-    "silver-bangle-5": "2026-12-07T12:13:38.425210+09:00"
+    "silver-bangle-5": "2026-12-07T12:13:38.425210+09:00",
+    "leather-bracelet-5": "2026-12-07T23:57:28.953211+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -226,18 +227,19 @@
   ],
   "sitemap_at": "2026-11-02T19:59:05.010677+09:00",
   "last": {
-    "handle": "silver-bangle-5",
-    "url": "https://wardrobe-lab.jp/blogs/news/silver-bangle-5",
-    "post_id": "18116614300883996",
-    "at": "2026-12-07T12:13:38.425210+09:00",
-    "mode": "auto:noon"
+    "handle": "leather-bracelet-5",
+    "url": "https://wardrobe-lab.jp/blogs/news/leather-bracelet-5",
+    "post_id": "18139981300707930",
+    "at": "2026-12-07T23:57:28.953211+09:00",
+    "mode": "auto:evening"
   },
   "last_backfill_date": "2026-11-05",
   "last_new_date": "2026-11-06",
   "slots": {
     "date": "2026-12-07",
     "done": [
-      "noon"
+      "noon",
+      "evening"
     ]
   }
 }
