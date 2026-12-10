@@ -62,7 +62,8 @@
     "leather-bracelet-5": "2026-12-07T23:57:28.953211+09:00",
     "adult-cap-5": "2026-12-08T13:10:05.256358+09:00",
     "gold-gate-foo-dog-trading-cowboy-indian-popup-2026": "2026-12-09T11:25:21.515607+09:00",
-    "jogger-pants-5": "2026-12-10T15:42:22.320343+09:00"
+    "jogger-pants-5": "2026-12-10T15:42:22.320343+09:00",
+    "gentle-monster-intelligent-eyewear-gemini-2026": "2026-12-11T08:55:10.872110+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -230,18 +231,18 @@
   ],
   "sitemap_at": "2026-11-02T19:59:05.010677+09:00",
   "last": {
-    "handle": "jogger-pants-5",
-    "url": "https://wardrobe-lab.jp/blogs/news/jogger-pants-5",
-    "post_id": "18057653648598500",
-    "at": "2026-12-10T15:42:22.320343+09:00",
-    "mode": "auto:noon"
+    "handle": "gentle-monster-intelligent-eyewear-gemini-2026",
+    "url": "https://wardrobe-lab.jp/blogs/news/gentle-monster-intelligent-eyewear-gemini-2026",
+    "post_id": "18348900598287691",
+    "at": "2026-12-11T08:55:10.872110+09:00",
+    "mode": "auto:morning"
   },
   "last_backfill_date": "2026-11-05",
   "last_new_date": "2026-11-06",
   "slots": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "done": [
-      "noon"
+      "morning"
     ]
   }
 }
