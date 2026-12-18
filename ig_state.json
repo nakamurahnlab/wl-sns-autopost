@@ -87,7 +87,8 @@
     "nylon-tote-5": "2026-12-16T05:51:59.080163+09:00",
     "black-slacks-5": "2026-12-16T08:26:57.235181+09:00",
     "golf-rangefinder-5": "2026-12-17T04:37:49.601415+09:00",
-    "adidas-trx-80-kicks-lab-exclusive-2026": "2026-12-17T19:05:05.779389+09:00"
+    "adidas-trx-80-kicks-lab-exclusive-2026": "2026-12-17T19:05:05.779389+09:00",
+    "baracuta-journal-standard-g-mslink-2027": "2026-12-18T16:06:00.304857+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -515,14 +516,14 @@
     "https://wardrobe-lab.jp/blogs/news/zoff-star-wars-50th-collection-2027"
   ],
   "sitemap_at": "2026-12-16T08:26:48.026745+09:00",
-  "last_new_date": "2026-12-17",
+  "last_new_date": "2026-12-18",
   "last": {
-    "handle": "adidas-trx-80-kicks-lab-exclusive-2026",
-    "url": "https://wardrobe-lab.jp/blogs/news/adidas-trx-80-kicks-lab-exclusive-2026",
-    "media_id": "18130860547807705",
-    "at": "2026-12-17T19:05:05.779389+09:00",
-    "mode": "backfill",
-    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20261217-9dda2fc5a8.jpg"
+    "handle": "baracuta-journal-standard-g-mslink-2027",
+    "url": "https://wardrobe-lab.jp/blogs/news/baracuta-journal-standard-g-mslink-2027",
+    "media_id": "17971052229213915",
+    "at": "2026-12-18T16:06:00.304857+09:00",
+    "mode": "new",
+    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20261218-3f73e7f1a5.jpg"
   },
   "last_backfill_date": "2026-12-17"
 }
