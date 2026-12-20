@@ -93,7 +93,8 @@
     "luxury-ballpoint-5": "2026-12-19T00:56:46.076974+09:00",
     "alden-wild-life-tailor-military-last-crepe-2026": "2026-12-19T18:26:12.834649+09:00",
     "leather-belt-brand-5": "2026-12-20T00:09:37.434444+09:00",
-    "barbour-journal-standard-relume-old-bedale-denim-2027": "2026-12-20T18:33:39.019289+09:00"
+    "barbour-journal-standard-relume-old-bedale-denim-2027": "2026-12-20T18:33:39.019289+09:00",
+    "gadget-pouch-5": "2026-12-21T00:25:37.571451+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -549,14 +550,14 @@
     "https://wardrobe-lab.jp/blogs/news/zoff-star-wars-50th-collection-2027"
   ],
   "sitemap_at": "2026-12-19T18:25:56.036059+09:00",
-  "last_new_date": "2026-12-20",
+  "last_new_date": "2026-12-21",
   "last": {
-    "handle": "barbour-journal-standard-relume-old-bedale-denim-2027",
-    "url": "https://wardrobe-lab.jp/blogs/news/barbour-journal-standard-relume-old-bedale-denim-2027",
-    "media_id": "18133833637857913",
-    "at": "2026-12-20T18:33:39.019289+09:00",
-    "mode": "backfill",
-    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20261220-281f73883c.jpg"
+    "handle": "gadget-pouch-5",
+    "url": "https://wardrobe-lab.jp/blogs/news/gadget-pouch-5",
+    "media_id": "18350667478277332",
+    "at": "2026-12-21T00:25:37.571451+09:00",
+    "mode": "new",
+    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20261221-1dbbc15463.jpg"
   },
   "last_backfill_date": "2026-12-20"
 }
