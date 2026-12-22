@@ -97,7 +97,8 @@
     "gadget-pouch-5": "2026-12-21T00:25:37.571451+09:00",
     "afb-subu-studded-fur-mule-boots-2026": "2026-12-21T19:53:17.635892+09:00",
     "weekender-bag-5": "2026-12-22T04:24:30.060086+09:00",
-    "avirex-fukubukuro-2027-mens": "2026-12-22T19:29:54.274304+09:00"
+    "avirex-fukubukuro-2027-mens": "2026-12-22T19:29:54.274304+09:00",
+    "espresso-machine-5": "2026-12-23T02:11:37.941617+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -568,14 +569,14 @@
     "https://wardrobe-lab.jp/blogs/news/zoff-star-wars-50th-collection-2027"
   ],
   "sitemap_at": "2026-12-22T19:29:37.696446+09:00",
-  "last_new_date": "2026-12-22",
+  "last_new_date": "2026-12-23",
   "last": {
-    "handle": "avirex-fukubukuro-2027-mens",
-    "url": "https://wardrobe-lab.jp/blogs/news/avirex-fukubukuro-2027-mens",
-    "media_id": "18123636556799277",
-    "at": "2026-12-22T19:29:54.274304+09:00",
-    "mode": "backfill",
-    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20261222-ff19e75dfc.jpg"
+    "handle": "espresso-machine-5",
+    "url": "https://wardrobe-lab.jp/blogs/news/espresso-machine-5",
+    "media_id": "18121472960012484",
+    "at": "2026-12-23T02:11:37.941617+09:00",
+    "mode": "new",
+    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20261223-cccabf1d70.jpg"
   },
   "last_backfill_date": "2026-12-22"
 }
