@@ -93,7 +93,8 @@
     "spring-wallet-2027": "2026-12-24T22:37:02.060261+09:00",
     "riv-by-red-card-tokyo-kaneko-keiji-2027": "2026-12-25T09:00:16.932505+09:00",
     "new-year-sale-items-5": "2026-12-25T14:30:43.424631+09:00",
-    "new-year-business-items-5": "2026-12-25T22:27:29.574326+09:00"
+    "new-year-business-items-5": "2026-12-25T22:27:29.574326+09:00",
+    "toll-free-super-stitch-exclusive-ww2-denim-2026": "2026-12-26T08:49:48.249600+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -261,20 +262,18 @@
   ],
   "sitemap_at": "2026-11-02T19:59:05.010677+09:00",
   "last": {
-    "handle": "new-year-business-items-5",
-    "url": "https://wardrobe-lab.jp/blogs/news/new-year-business-items-5",
-    "post_id": "17983629411153697",
-    "at": "2026-12-25T22:27:29.574326+09:00",
-    "mode": "auto:evening"
+    "handle": "toll-free-super-stitch-exclusive-ww2-denim-2026",
+    "url": "https://wardrobe-lab.jp/blogs/news/toll-free-super-stitch-exclusive-ww2-denim-2026",
+    "post_id": "18103813760411776",
+    "at": "2026-12-26T08:49:48.249600+09:00",
+    "mode": "auto:morning"
   },
   "last_backfill_date": "2026-11-05",
   "last_new_date": "2026-11-06",
   "slots": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "done": [
-      "morning",
-      "noon",
-      "evening"
+      "morning"
     ]
   }
 }
