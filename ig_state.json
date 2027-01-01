@@ -115,7 +115,8 @@
     "blue-blue-japan-nenrin-series-new-models-2026": "2026-12-30T19:56:31.101722+09:00",
     "temperature-kettle-5": "2026-12-31T02:16:34.708335+09:00",
     "aeon-doublefocus-corporate-collab-tee-2027": "2026-12-31T20:16:12.752097+09:00",
-    "knit-jacket-5": "2027-01-01T02:29:19.582645+09:00"
+    "knit-jacket-5": "2027-01-01T02:29:19.582645+09:00",
+    "blueover-pholus-order-event-osaka-2026": "2027-01-01T20:25:49.586954+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -267,6 +268,7 @@
     "https://wardrobe-lab.jp/blogs/news/g1990-slow-leather-tote-2026",
     "https://wardrobe-lab.jp/blogs/news/gadget-pouch-5",
     "https://wardrobe-lab.jp/blogs/news/gap-diamond-cross-ranch-collection-2026",
+    "https://wardrobe-lab.jp/blogs/news/genten-jojo-stardust-crusaders-leather-2027",
     "https://wardrobe-lab.jp/blogs/news/gentle-monster-intelligent-eyewear-gemini-2026",
     "https://wardrobe-lab.jp/blogs/news/gift-50s-men-birthday",
     "https://wardrobe-lab.jp/blogs/news/gift-anniversary-husband",
@@ -366,6 +368,7 @@
     "https://wardrobe-lab.jp/blogs/news/key-case-5",
     "https://wardrobe-lab.jp/blogs/news/kingz-samantha-simple-tote-revival-2026",
     "https://wardrobe-lab.jp/blogs/news/kith-clarks-ridgevale-2026",
+    "https://wardrobe-lab.jp/blogs/news/knit-jacket-5",
     "https://wardrobe-lab.jp/blogs/news/knit-polo-mens-summer-coordinate",
     "https://wardrobe-lab.jp/blogs/news/knit-vest-5",
     "https://wardrobe-lab.jp/blogs/news/knot-toga-cordovan-patina-strap-2026",
@@ -454,6 +457,7 @@
     "https://wardrobe-lab.jp/blogs/news/mods-coat-5",
     "https://wardrobe-lab.jp/blogs/news/monk-strap-5",
     "https://wardrobe-lab.jp/blogs/news/mountain-parka-5",
+    "https://wardrobe-lab.jp/blogs/news/nanga-hanshin-tigers-down-jacket-2027",
     "https://wardrobe-lab.jp/blogs/news/natsu-mens-shirt-brand",
     "https://wardrobe-lab.jp/blogs/news/necktie-brand-5",
     "https://wardrobe-lab.jp/blogs/news/needles-journal-standard-synthetic-leather-track-jacket-2026",
@@ -514,6 +518,7 @@
     "https://wardrobe-lab.jp/blogs/news/self-reward-yearend-men",
     "https://wardrobe-lab.jp/blogs/news/selvedge-denim-5",
     "https://wardrobe-lab.jp/blogs/news/service-boots-5",
+    "https://wardrobe-lab.jp/blogs/news/sfc-urban-research-buyers-select-black-collection-2027",
     "https://wardrobe-lab.jp/blogs/news/shawl-collar-cardigan-5",
     "https://wardrobe-lab.jp/blogs/news/shearling-jacket-5",
     "https://wardrobe-lab.jp/blogs/news/shelby-beyond-bracelet-white",
@@ -557,6 +562,7 @@
     "https://wardrobe-lab.jp/blogs/news/taion-wind-and-sea-2026",
     "https://wardrobe-lab.jp/blogs/news/takeru-satoh-mulga-and-co-collab-2026",
     "https://wardrobe-lab.jp/blogs/news/tatras-hosoo-nishijin-down-2026",
+    "https://wardrobe-lab.jp/blogs/news/temperature-kettle-5",
     "https://wardrobe-lab.jp/blogs/news/the-north-face-fukubukuro-2027-mens",
     "https://wardrobe-lab.jp/blogs/news/the-north-face-vectiv-taraval-gore-tex-black",
     "https://wardrobe-lab.jp/blogs/news/thule-accent-backpack-black-edition",
@@ -608,6 +614,7 @@
     "https://wardrobe-lab.jp/blogs/news/wine-glass-5",
     "https://wardrobe-lab.jp/blogs/news/winter-boots-5",
     "https://wardrobe-lab.jp/blogs/news/winter-fragrance-5",
+    "https://wardrobe-lab.jp/blogs/news/winter-sale-buy-or-wait-men",
     "https://wardrobe-lab.jp/blogs/news/winter-setup-5",
     "https://wardrobe-lab.jp/blogs/news/winter-trousers-5",
     "https://wardrobe-lab.jp/blogs/news/wireless-earbuds-5",
@@ -619,15 +626,15 @@
     "https://wardrobe-lab.jp/blogs/news/ys-fragment-ys-coat-collab-2026",
     "https://wardrobe-lab.jp/blogs/news/zoff-star-wars-50th-collection-2027"
   ],
-  "sitemap_at": "2026-12-29T20:18:58.773602+09:00",
+  "sitemap_at": "2027-01-01T20:25:32.775275+09:00",
   "last_new_date": "2027-01-01",
   "last": {
-    "handle": "knit-jacket-5",
-    "url": "https://wardrobe-lab.jp/blogs/news/knit-jacket-5",
-    "media_id": "17915020290327161",
-    "at": "2027-01-01T02:29:19.582645+09:00",
-    "mode": "new",
-    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20270101-ea84e117d5.jpg"
+    "handle": "blueover-pholus-order-event-osaka-2026",
+    "url": "https://wardrobe-lab.jp/blogs/news/blueover-pholus-order-event-osaka-2026",
+    "media_id": "18137655319699929",
+    "at": "2027-01-01T20:25:49.586954+09:00",
+    "mode": "backfill",
+    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20270101-e1550325d5.jpg"
   },
-  "last_backfill_date": "2026-12-31"
+  "last_backfill_date": "2027-01-01"
 }
