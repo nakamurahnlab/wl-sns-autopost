@@ -117,7 +117,8 @@
     "aeon-doublefocus-corporate-collab-tee-2027": "2026-12-31T20:16:12.752097+09:00",
     "knit-jacket-5": "2027-01-01T02:29:19.582645+09:00",
     "blueover-pholus-order-event-osaka-2026": "2027-01-01T20:25:49.586954+09:00",
-    "beams-50th-the-classic-logo-champion-2027": "2027-01-02T17:20:26.735314+09:00"
+    "beams-50th-the-classic-logo-champion-2027": "2027-01-02T17:20:26.735314+09:00",
+    "boa-fleece-jacket-5": "2027-01-02T19:36:28.406332+09:00"
   },
   "sitemap": [
     "https://wardrobe-lab.jp/blogs/news/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%81%AF-%E5%B0%91%E3%81%97%E6%B4%BE%E6%89%8B%E3%81%AA%E3%81%8F%E3%82%89%E3%81%84%E3%81%8C%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E6%98%A5%E3%81%AB%E6%98%A0%E3%81%88%E3%82%8B%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E7%89%B9%E9%9B%86-%E4%B8%AD%E7%B7%A8",
@@ -630,12 +631,12 @@
   "sitemap_at": "2027-01-01T20:25:32.775275+09:00",
   "last_new_date": "2027-01-02",
   "last": {
-    "handle": "beams-50th-the-classic-logo-champion-2027",
-    "url": "https://wardrobe-lab.jp/blogs/news/beams-50th-the-classic-logo-champion-2027",
-    "media_id": "18123405485024659",
-    "at": "2027-01-02T17:20:26.735314+09:00",
-    "mode": "new",
-    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20270102-4ebbbf3d72.jpg"
+    "handle": "boa-fleece-jacket-5",
+    "url": "https://wardrobe-lab.jp/blogs/news/boa-fleece-jacket-5",
+    "media_id": "18086951441373974",
+    "at": "2027-01-02T19:36:28.406332+09:00",
+    "mode": "backfill",
+    "image": "https://raw.githubusercontent.com/nakamurahnlab/wl-sns-autopost/main/images/20270102-934e820057.jpg"
   },
-  "last_backfill_date": "2027-01-01"
+  "last_backfill_date": "2027-01-02"
 }
